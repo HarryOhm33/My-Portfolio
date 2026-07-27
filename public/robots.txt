@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harryohm33.info/sitemap.xml
