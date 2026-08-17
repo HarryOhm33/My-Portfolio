@@ -14,8 +14,11 @@ import {
   Navigate,
 } from "react-router-dom";
 import Service from "./components/Service/Service";
+import Faq from './pages/Faq';
+
 
 const router = createBrowserRouter([
+  { path: '/faq', element: <Faq /> },
   {
     path: "/",
     element: (
