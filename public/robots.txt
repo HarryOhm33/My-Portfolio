@@ -1,0 +1,4 @@
+
+User-agent: *
+Allow: /
+Sitemap: https://haryyohm33.fun/sitemap.xml
