@@ -25,6 +25,7 @@ export default function Navbar() {
       <img src={logo} alt="logo" className="nav-logo" />
       <img src={menu_open} alt="" onClick={openMenu} className="nav-mob-open" />
       <ul ref={menuRef} className="nav-menu">
+  <li><Link to="/faq">FAQ</Link></li>
         <img
           src={menu_close}
           onClick={closeMenu}
